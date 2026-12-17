@@ -40,3 +40,4 @@ A modern, responsive student management dashboard built using React.js.
 ## Project
 
 Developed as part of my React.js internship project.
+https://nexus-student-management.netlify.app/
